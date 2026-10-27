@@ -90,6 +90,7 @@ a:focus-visible { outline: 3px solid #003f63; outline-offset: 5px; }
 .works-grid { margin-top: 57px; display: grid; grid-template-columns: repeat(3, 302px); column-gap: 63px; row-gap: 58px; }
 .work-card > img { display: block; width: 302px; height: 302px; object-fit: cover; }
 .work-card h3 { margin-top: 25px; font-size: 18px; font-weight: 700; line-height: 27px; }
+.work-description { margin-top: 12px; font-size: 14px; line-height: 1.7; }
 .category { display: table; margin-top: 22px; padding: 1px 8px 2px; border-radius: 4px; background: #b3b3b3; font-size: 14px; line-height: 18px; font-weight: 700; }
 .view-more { margin: 60px auto 0; }
 .about { height: 539px; padding-top: 79px; background: #ccc; }
