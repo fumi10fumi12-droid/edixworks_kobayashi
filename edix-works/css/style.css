@@ -1,0 +1,104 @@
+@charset "UTF-8";
+
+/* Noto Sans JPは使用文字を収録し、ローカルから読み込みます。 */
+@font-face { font-family: "Noto Sans JP"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/NotoSansJP-400.ttf") format("truetype"); }
+@font-face { font-family: "Noto Sans JP"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/NotoSansJP-700.ttf") format("truetype"); }
+@font-face { font-family: "Noto Sans JP"; font-style: normal; font-weight: 900; font-display: swap; src: url("../assets/fonts/NotoSansJP-900.ttf") format("truetype"); }
+
+/* 添付デザインの原寸に合わせた、幅1440pxを基準とするPCレイアウト。 */
+:root {
+  --navy: #00486e;
+  --blue: #0078bd;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  min-width: 1440px;
+  margin: 0;
+  color: #000;
+  background: #fff;
+  font-family: "Noto Sans JP", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul { margin: 0; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid #003f63; outline-offset: 5px; }
+.site-header {
+  position: absolute;
+  z-index: 1;
+  top: 40px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+}
+.logo { font-size: 24px; font-weight: 700; line-height: 40px; }
+.site-header ul { display: flex; align-items: center; gap: 40px; padding: 0; list-style: none; }
+.site-header nav { font-size: 16px; font-weight: 700; }
+.site-header li:last-child { margin-left: 10px; }
+.pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 182px;
+  height: 40px;
+  border: 1px solid #000;
+  border-radius: 24px;
+  background: var(--blue);
+  color: #d5d5d5;
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 700;
+}
+.hero {
+  height: 663px;
+  position: relative;
+  background: url("../assets/Figma_top.png") center center / cover no-repeat;
+}
+.hero-copy { position: absolute; top: 264px; width: 100%; text-align: center; }
+.hero h1 {
+  color: #b4b4b4;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.5;
+  -webkit-text-stroke: 1px #000;
+}
+.hero p { margin-top: 7px; color: #ddd; font-size: 14px; font-weight: 700; line-height: 22px; }
+.content-width { width: 1032px; margin-inline: auto; }
+.section-heading { text-align: center; }
+.section-heading h2 { font-size: 48px; font-weight: 700; line-height: 1.25; }
+.section-heading > p { color: var(--navy); font-size: 14px; font-weight: 900; line-height: 20px; }
+.service { padding-top: 160px; }
+.service-grid { display: grid; grid-template-columns: repeat(3, 302px); gap: 63px; margin-top: 89px; }
+.service-card { text-align: center; }
+.service-icon {
+  width: 142px;
+  height: 140px;
+  margin-inline: auto;
+  border-radius: 50%;
+  background: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.service-icon img { display: block; object-fit: contain; }
+.service-card h3 { margin-top: 20px; font-size: 24px; line-height: 36px; font-weight: 900; }
+.service-card > p { margin-top: 20px; text-align: left; font-size: 16px; font-weight: 900; line-height: 18px; overflow-wrap: anywhere; }
+.works { padding-top: 177px; padding-bottom: 168px; }
+.works-grid { margin-top: 57px; display: grid; grid-template-columns: repeat(3, 302px); column-gap: 63px; row-gap: 58px; }
+.work-card > img { display: block; width: 302px; height: 302px; object-fit: cover; }
+.work-card h3 { margin-top: 25px; font-size: 18px; font-weight: 700; line-height: 27px; }
+.category { display: table; margin-top: 22px; padding: 1px 8px 2px; border-radius: 4px; background: #b3b3b3; font-size: 14px; line-height: 18px; font-weight: 700; }
+.view-more { margin: 60px auto 0; }
+.about { height: 539px; padding-top: 79px; background: #ccc; }
+.profile { width: 748px; display: flex; align-items: flex-start; gap: 64px; margin: 64px auto 0; }
+.profile-photo { display: block; width: 200px; height: 200px; object-fit: cover; object-position: left center; border: 1px solid #aaa; border-radius: 50%; }
+.profile-copy { width: 484px; }
+.profile-copy h3 { font-size: 36px; font-weight: 400; line-height: 48px; }
+.profile-copy p { margin-top: 15px; font-size: 16px; font-weight: 700; line-height: 19px; }
+.site-footer { height: 18px; background: var(--blue); color: #ddd; padding-right: 64px; text-align: right; }
+.site-footer small { display: block; font-size: 14px; line-height: 18px; }
+
+.graphic-icon { transform: translateX(12px); }
