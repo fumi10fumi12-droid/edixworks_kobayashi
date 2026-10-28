@@ -2,10 +2,11 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=1440">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="東京都を拠点に活動するデザイナー、Edix Worksのポートフォリオ。グラフィックデザイン・Webデザイン・ディレクションの制作実績をご紹介します。">
   <title>Edix Works</title>
   <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/works-carousel.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -23,7 +24,7 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero-copy">
         <h1 id="hero-title">小林史典</h1>
-        <p>東京都を拠点に活動するデザイナーです。グラフィックとWebデザインが得意です。</p>
+        <p>ASIとITの技術で人間の生活をより快適にしてゆくことをモットーに活動しています。</p>
       </div>
     </section>
     <section class="service" id="service" aria-labelledby="service-title">
@@ -34,18 +35,18 @@
       <div class="service-grid content-width">
         <article class="service-card">
           <div class="service-icon"><img class="graphic-icon" src="./assets/icon2.png" alt="" width="96" height="81"></div>
-          <h3>Graphic Design</h3>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキ</p>
+          <h3>グラフィックデザイン</h3>
+          <p>ロゴやバナー、印刷物まで。伝えたい想いを形にし、ブランドの魅力がひと目で伝わるデザインを制作します。</p>
         </article>
         <article class="service-card">
           <div class="service-icon"><img class="web-icon" src="./assets/icon1.png" alt="" width="90" height="71"></div>
-          <h3>Web Design</h3>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキ</p>
+          <h3>ウェブデザイン</h3>
+          <p>見やすさと使いやすさを大切に。AIを活用し、デザインから実装まで、目的に寄り添うWebサイトを制作します。</p>
         </article>
         <article class="service-card">
           <div class="service-icon"><img class="direction-icon" src="./assets/icon3.png" alt="" width="90" height="77"></div>
-          <h3>Direction</h3>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキ</p>
+          <h3>ディレクション</h3>
+          <p>想いや課題を丁寧にひもとき、企画から制作の進行までをサポート。対話を重ね、目指すゴールへ一緒に進みます。</p>
         </article>
       </div>
     </section>
@@ -63,25 +64,36 @@
         </article>
         <article class="work-card">
           <img src="./assets/work1.jpg" alt="グラデーションを使った3台のスマートフォンのUIデザイン" width="302" height="302">
-          <h3>プロジェクト名が入ります</h3><p class="category">UIデザイン</p>
+          <h3>グラデーションのモバイルUI</h3>
+          <p class="work-description">柔らかなグラデーションとシンプルなボタンを組み合わせ、軽やかで親しみやすい印象に仕上げたモバイルUIです。</p>
+          <p class="category">UIデザイン</p>
         </article>
         <article class="work-card">
           <img src="./assets/work4.jpg" alt="紫色と白色のスマートフォンのグラフィックデザイン" width="302" height="302">
-          <h3>プロジェクト名が入ります</h3><p class="category">グラフィックデザイン</p>
+          <h3>パープルのブランドビジュアル</h3>
+          <p class="work-description">パープルとホワイトを基調に、大胆な文字配置と余白で、洗練されたブランドの世界観を表現したビジュアルです。</p>
+          <p class="category">グラフィックデザイン</p>
         </article>
         <article class="work-card">
           <img src="./assets/work3.jpg" alt="オレンジ色のモバイル画面のグラフィックデザイン" width="302" height="302">
-          <h3>プロジェクト名が入ります</h3><p class="category">グラフィックデザイン</p>
+          <h3>オレンジのタイポグラフィ</h3>
+          <p class="work-description">鮮やかなオレンジに白い文字を重ね、文字の大小と配置にリズムを持たせた、エネルギッシュなグラフィックです。</p>
+          <p class="category">グラフィックデザイン</p>
         </article>
         <article class="work-card">
           <img src="./assets/work5.jpg" alt="波の写真を使ったスマートフォンのWebデザイン" width="302" height="302">
-          <h3>プロジェクト名が入ります</h3><p class="category">ウェブデザイン</p>
+          <h3>海をテーマにしたモバイルサイト</h3>
+          <p class="work-description">波の写真を画面いっぱいに生かし、海の青と白い文字で爽やかな世界観を表現したモバイルサイトのデザインです。</p>
+          <p class="category">ウェブデザイン</p>
         </article>
         <article class="work-card">
           <img src="./assets/work2.jpg" alt="パソコン、タブレット、スマートフォンで表示したWebデザイン" width="302" height="302">
-          <h3>プロジェクト名が入ります</h3><p class="category">ウェブデザイン</p>
+          <h3>マルチデバイス対応サイト</h3>
+          <p class="work-description">パソコン・タブレット・スマートフォンでの閲覧を想定し、画面サイズに合わせて情報を見やすく配置したサイトです。</p>
+          <p class="category">ウェブデザイン</p>
         </article>
       </div>
+      <div class="works-dots" role="group" aria-label="制作実績の表示切り替え" hidden></div>
       <a class="pill view-more" href="#works-list">VIEW More</a>
     </section>
     <section class="about" id="about" aria-labelledby="about-title">
@@ -90,14 +102,17 @@
         <p>私について</p>
       </div>
       <div class="profile">
-        <img class="profile-photo" src="./assets/about.jpg" alt="Fuminori Kobayashiのプロフィール写真" width="200" height="200">
+        <div class="profile-portrait">
+          <img class="profile-photo" src="./assets/my-photo.png" alt="小林史典のプロフィールイラスト" width="200" height="200">
+          <img class="profile-photo profile-smile" src="./assets/my-photo-smile.png" alt="" aria-hidden="true" width="200" height="200">
+        </div>
         <div class="profile-copy">
-          <h3>Fuminori Kobayashi</h3>
-          <p>WebデザインとAIコーディングを学習中の[小林史典]です。</p>
+          <h3>小林史典</h3>
+          <p>WebデザインとAIコーディングを学習中の小林史典です。</p>
         </div>
       </div>
     </section>
   </main>
-  <footer class="site-footer"><small>©Tanaka Aoi</small></footer>
+  <footer class="site-footer"><small>©Fuminori　Kobayashi</small></footer>
 </body>
 </html>
