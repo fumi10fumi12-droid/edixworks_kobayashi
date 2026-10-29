@@ -63,7 +63,8 @@ a:focus-visible { outline: 3px solid #003f63; outline-offset: 5px; }
   font-weight: 700;
 }
 .hero {
-  height: max(663px, 42.85vw);
+  min-height: max(760px, 42.85vw);
+  padding: max(380px, 24vw) 0 96px;
   position: relative;
   overflow: hidden;
   isolation: isolate;
@@ -71,10 +72,13 @@ a:focus-visible { outline: 3px solid #003f63; outline-offset: 5px; }
 }
 .hero-scene {
   position: absolute;
-  inset: -1%;
+  inset: 0;
+  height: max(663px, 42.85vw);
   z-index: 0;
   pointer-events: none;
   transform-origin: 85% 35%;
+  -webkit-mask-image: linear-gradient(to bottom, #000 90%, transparent);
+  mask-image: linear-gradient(to bottom, #000 90%, transparent);
   animation: hero-camera-move 28s ease-in-out infinite alternate;
 }
 .hero-photo, .hero-screen-layer { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
@@ -151,7 +155,7 @@ a:focus-visible { outline: 3px solid #003f63; outline-offset: 5px; }
   .hero-scene, .hero-atmosphere, .hero-reflection, .hero-screen-trace, .hero-screen-scan { animation: none; }
   .hero-screen-layer { display: none; }
 }
-.hero-copy { position: absolute; z-index: 2; top: 264px; width: 100%; text-align: center; }
+.hero-copy { position: relative; z-index: 2; width: 100%; text-align: center; }
 .hero h1 {
   display: inline-block;
   padding-inline: 0.2em;
@@ -192,12 +196,17 @@ a:focus-visible { outline: 3px solid #003f63; outline-offset: 5px; }
 .service-visual {
   width: 100%;
   aspect-ratio: 3 / 2;
-  overflow: hidden;
   border-radius: 14px;
-  background: #e9f0f4;
-  box-shadow: 0 10px 28px rgb(0 46 71 / 8%);
 }
-.service-visual img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.service-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+  box-shadow: 0 10px 28px rgb(0 46 71 / 8%);
+  transition: transform 600ms cubic-bezier(.22, 1, .36, 1), box-shadow 600ms ease;
+}
 .service-step { margin-top: 24px; color: var(--navy); font-size: 12px; line-height: 1.8; font-weight: 700; letter-spacing: .08em; }
 .service-card h3 { margin-top: 10px; font-size: 22px; line-height: 1.6; font-weight: 700; }
 .service-description { margin-top: 16px; font-size: 15px; font-weight: 400; line-height: 1.9; overflow-wrap: anywhere; }
@@ -216,12 +225,18 @@ a:focus-visible { outline: 3px solid #003f63; outline-offset: 5px; }
   transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 600ms ease;
 }
 @media (hover: hover) and (pointer: fine) {
+  .service-visual:hover img {
+    transform: translateY(-6px) scale(1.025);
+    box-shadow: 0 18px 36px rgb(0 72 110 / 18%);
+  }
   .work-card > img:hover {
     transform: translateY(-5px) scale(1.045);
     box-shadow: 0 16px 30px rgb(0 72 110 / 18%);
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .service-visual img { transition: none; }
+  .service-visual:hover img { transform: none; }
   .work-card > img { transition: none; }
   .work-card > img:hover { transform: none; }
 }
@@ -269,7 +284,7 @@ a:focus-visible { outline: 3px solid #003f63; outline-offset: 5px; }
   .site-header .nav-link { min-height: 64px; }
   .nav-icon { width: 36px; height: 36px; }
   .site-header .contact-link { width: 96px; font-size: 14px; }
-  .hero { height: auto; min-height: 560px; display: flex; align-items: center; padding: 180px 24px 100px; }
+  .hero { height: auto; min-height: 560px; display: flex; align-items: center; padding: calc(140px + min(210px, 50vw)) 24px 100px; }
   .hero-scene {
     inset: 96px 0 auto;
     height: min(420px, 100vw);
