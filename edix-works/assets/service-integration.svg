@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <title>AIを中心につながる業務システム</title>
+  <defs>
+    <linearGradient id="chip" x1="34" y1="32" x2="87" y2="90" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#cce9f5"/></linearGradient>
+    <linearGradient id="core" x1="46" y1="44" x2="76" y2="78" gradientUnits="userSpaceOnUse"><stop stop-color="#237ca2"/><stop offset="1" stop-color="#06466d"/></linearGradient>
+  </defs>
+  <g stroke="#8cd8eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 33v15h14m66-15v15H86M20 87V72h14m66 15V72H86"/>
+    <path d="M48 25v9m12-12v12m12-9v9M48 86v9m12-9v12m12-12v9"/>
+  </g>
+  <rect x="36" y="37" width="52" height="52" rx="12" fill="#002f4b" opacity=".2"/>
+  <rect x="34" y="34" width="52" height="52" rx="12" fill="url(#chip)" stroke="#fff" stroke-width="1.5"/>
+  <rect x="44" y="44" width="32" height="32" rx="7" fill="url(#core)"/>
+  <path d="m50 66 5-13 5 13m-8-4h6m9-9v13" stroke="#effbff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f1fbff" fill-opacity=".12" stroke="#b9e9f6" stroke-width="1.5">
+    <rect x="10" y="13" width="20" height="20" rx="6"/>
+    <rect x="90" y="13" width="20" height="20" rx="6"/>
+    <rect x="10" y="87" width="20" height="20" rx="6"/>
+    <rect x="90" y="87" width="20" height="20" rx="6"/>
+  </g>
+  <g stroke="#d2f5ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 21h8m-8 4h5m75-1 3-4 3 2 3-3M16 97l3 3 5-6M96 94h8m-8 5h8"/>
+  </g>
+  <circle cx="79" cy="40" r="3" fill="#80d8c8"/>
+</svg>

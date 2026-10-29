@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>人と専門性を伝えるプロフィール</title>
+  <defs>
+    <linearGradient id="surface" x1="10" y1="6" x2="54" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".96"/><stop offset="1" stop-color="#d9edf5" stop-opacity=".8"/></linearGradient>
+    <linearGradient id="portrait" x1="24" y1="22" x2="43" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#d7f0f2"/><stop offset="1" stop-color="#8dc6d5"/></linearGradient>
+  </defs>
+  <rect x="5" y="7" width="54" height="54" rx="17" fill="#003957" opacity=".09"/>
+  <rect x="5" y="3" width="54" height="54" rx="17" fill="url(#surface)" stroke="#fff" stroke-opacity=".85"/>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="31" cy="29" r="17" fill="#f6fcfe" stroke="#174c68"/>
+    <path d="M20 42v-2a11 9 0 0 1 22 0v2" fill="url(#portrait)" stroke="#174c68"/>
+    <circle cx="31" cy="24" r="6" fill="url(#portrait)" stroke="#174c68"/>
+    <circle cx="45" cy="43" r="7" fill="#358a9e" stroke="#e9f8fc"/>
+    <path d="m42 43 2 2 4-5" stroke="#fff"/>
+  </g>
+</svg>

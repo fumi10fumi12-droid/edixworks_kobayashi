@@ -3,22 +3,29 @@
   const dots = document.querySelector('.works-dots');
   if (!track || !dots) return;
 
-  const cards = [...track.querySelectorAll('.work-card')];
+  const allCards = [...track.querySelectorAll('.work-card')];
+  const moreButton = document.querySelector('.view-more');
+  let cards = allCards.filter(card => !card.hidden);
   const mobile = window.matchMedia('(max-width: 767px)');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let current = 0;
   let scrollFrame = 0;
+  let buttons = [];
+  let lastWidth = 0;
 
-  const buttons = cards.map((card, index) => {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'works-dot';
-    button.setAttribute('aria-label', `${index + 1}件目：${card.querySelector('h3').textContent}`);
-    button.setAttribute('aria-controls', 'works-list');
-    button.addEventListener('click', () => goTo(index));
-    dots.append(button);
-    return button;
-  });
+  function renderDots() {
+    dots.replaceChildren();
+    buttons = cards.map((card, index) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'works-dot';
+      button.setAttribute('aria-label', `${index + 1}件目：${card.querySelector('h3').textContent}`);
+      button.setAttribute('aria-controls', 'works-list');
+      button.addEventListener('click', () => goTo(index));
+      dots.append(button);
+      return button;
+    });
+  }
 
   function markCurrent(index) {
     current = index;
@@ -57,7 +64,7 @@
       track.tabIndex = 0;
       track.setAttribute('role', 'region');
       track.setAttribute('aria-roledescription', 'カルーセル');
-      track.setAttribute('aria-label', '制作実績。左右にスワイプして表示を切り替え');
+      track.setAttribute('aria-label', '公開事例。左右にスワイプして表示を切り替え');
       goTo(current, 'auto');
     } else {
       ['tabindex', 'role', 'aria-roledescription', 'aria-label'].forEach(name => track.removeAttribute(name));
@@ -78,9 +85,35 @@
   });
 
   mobile.addEventListener('change', configure);
-  new ResizeObserver(() => {
+  moreButton?.addEventListener('click', () => {
+    const extraCards = allCards.filter(card => card.hidden);
+    if (!extraCards.length) return;
+    const firstNewIndex = cards.length;
+    extraCards.forEach(card => { card.hidden = false; });
+    cards = allCards.filter(card => !card.hidden);
+    renderDots();
+    markCurrent(current);
+    moreButton.setAttribute('aria-expanded', 'true');
+    moreButton.hidden = true;
+
+    const firstNewCard = extraCards[0];
+    firstNewCard.tabIndex = -1;
+    firstNewCard.focus({ preventScroll: true });
+    const behavior = reducedMotion.matches ? 'auto' : 'smooth';
+    if (mobile.matches) {
+      goTo(firstNewIndex, behavior);
+      track.scrollIntoView({ behavior, block: 'nearest' });
+    } else {
+      firstNewCard.scrollIntoView({ behavior, block: 'start' });
+    }
+  });
+
+  new ResizeObserver(([entry]) => {
+    if (entry.contentRect.width === lastWidth) return;
+    lastWidth = entry.contentRect.width;
     if (mobile.matches) goTo(current, 'auto');
   }).observe(track);
+  renderDots();
   markCurrent(0);
   configure();
 })();

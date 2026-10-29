@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>対話から成果へつなぐコンサルティング</title>
+  <defs>
+    <linearGradient id="surface" x1="10" y1="6" x2="54" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".96"/><stop offset="1" stop-color="#d9edf5" stop-opacity=".8"/></linearGradient>
+    <linearGradient id="dialogue" x1="24" y1="25" x2="49" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#c4e8ec"/><stop offset="1" stop-color="#7ebacb"/></linearGradient>
+  </defs>
+  <rect x="5" y="7" width="54" height="54" rx="17" fill="#003957" opacity=".09"/>
+  <rect x="5" y="3" width="54" height="54" rx="17" fill="url(#surface)" stroke="#fff" stroke-opacity=".85"/>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 25h17a6 6 0 0 1 6 6v10a5 5 0 0 1-5 5h-2v5l-8-5h-8a5 5 0 0 1-5-5V30a5 5 0 0 1 5-5Z" fill="url(#dialogue)" stroke="#358a9e"/>
+    <path d="M20 14h19a6 6 0 0 1 6 6v12a6 6 0 0 1-6 6H28l-8 6v-6a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6Z" fill="#f6fcfe" stroke="#174c68"/>
+    <path d="m21 30 6-6 5 3 6-7m-5 0h5v5" stroke="#358a9e"/>
+  </g>
+</svg>

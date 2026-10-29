@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <title>人に根づくAI活用と継続的な成長</title>
+  <defs>
+    <linearGradient id="panel" x1="34" y1="20" x2="100" y2="88" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#cce9f5"/></linearGradient>
+    <linearGradient id="person" x1="13" y1="83" x2="48" y2="109" gradientUnits="userSpaceOnUse"><stop stop-color="#b9eff8"/><stop offset="1" stop-color="#68bbd9"/></linearGradient>
+    <linearGradient id="bars" x1="51" y1="45" x2="85" y2="78" gradientUnits="userSpaceOnUse"><stop stop-color="#55badc"/><stop offset="1" stop-color="#1673a5"/></linearGradient>
+  </defs>
+  <rect x="37" y="22" width="66" height="69" rx="11" fill="#002f4b" opacity=".2"/>
+  <rect x="34" y="18" width="66" height="69" rx="11" fill="url(#panel)" stroke="#fff" stroke-width="1.5"/>
+  <path d="M46 31h21" stroke="#93bacd" stroke-width="3" stroke-linecap="round"/>
+  <g fill="url(#bars)"><rect x="49" y="65" width="8" height="12" rx="2"/><rect x="63" y="57" width="8" height="20" rx="2"/><rect x="77" y="47" width="8" height="30" rx="2"/></g>
+  <path d="m48 54 13-10 10 2 16-12m-8 0h8v8" stroke="#238c9e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 105v-7a18 18 0 0 1 36 0v7" fill="url(#person)" stroke="#eafaff" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="30" cy="64" r="11" fill="#effbff" stroke="#c5ebf7" stroke-width="2"/>
+  <path d="M21 105V95m18 10V95" stroke="#3586a9" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="88" cy="94" r="15" fill="#0c5e77" stroke="#b5edec" stroke-width="2"/>
+  <path d="m81 94 5 5 9-11" stroke="#adf0dc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

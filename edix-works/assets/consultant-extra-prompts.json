@@ -1,0 +1,23 @@
+{
+  "tool": "Built-in image_gen",
+  "photos": [
+    {
+      "key": "documents",
+      "file": "consultant-documents.jpg",
+      "title": "AI-OCRで請求書の入力と確認を効率化",
+      "prompt": "Use case: photorealistic-natural. Asset type: square website business case card photograph. Natural polished editorial corporate photography in a contemporary Japanese business environment, bright soft daylight, restrained navy and blue accents, warm natural skin tones, authentic candid scene, realistic hands and anatomy, edge-to-edge square crop, clear subject readable as a 300px thumbnail. Match a premium consulting website's existing natural office photography. No logos, brands, readable text, watermarks, illustrations, holograms or futuristic effects. Screens should display plausible interface layouts with all text too small to read. Primary request: a Japanese accounting professional at a bright office desk, using a laptop and an ordinary document scanner to digitize a neat stack of invoices. One hand holding a printed invoice, the other using the laptop. Monitor shows a realistic document preview next to structured accounting entry fields and a spreadsheet; no readable text or brands. Focus on the process of turning paper invoices into digital accounting data."
+    },
+    {
+      "key": "manufacturing",
+      "file": "consultant-manufacturing.jpg",
+      "title": "AIが設備制御のプログラム作成を支援",
+      "prompt": "Use case: photorealistic-natural. Asset type: square website business case card photograph. Natural polished editorial corporate photography in a contemporary Japanese business environment, bright soft daylight, restrained navy and blue accents, warm natural skin tones, authentic candid scene, realistic hands and anatomy, edge-to-edge square crop, clear subject readable as a 300px thumbnail. Match a premium consulting website's existing natural office photography. No logos, brands, readable text, watermarks, illustrations, holograms or futuristic effects. Screens should display plausible interface layouts with all text too small to read. Primary request: two Japanese industrial automation engineers in navy workwear in a clean modern factory, reviewing a laptop beside a production machine control cabinet. One engineer points to a plausible industrial programming interface on the screen while the other operates the laptop. Safe working environment, equipment not being serviced, neatly enclosed machinery in the softly blurred background. Human collaboration and practical AI-assisted manufacturing software engineering, not robots as the main subject."
+    },
+    {
+      "key": "municipal",
+      "file": "consultant-municipal.jpg",
+      "title": "自治体の文章作成や調査を生成AIで支援",
+      "prompt": "Use case: photorealistic-natural. Asset type: square website business case card photograph. Natural polished editorial corporate photography in a contemporary Japanese business environment, bright soft daylight, restrained navy and blue accents, warm natural skin tones, authentic candid scene, realistic hands and anatomy, edge-to-edge square crop, clear subject readable as a 300px thumbnail. Match a premium consulting website's existing natural office photography. No logos, brands, readable text, watermarks, illustrations, holograms or futuristic effects. Screens should display plausible interface layouts with all text too small to read. Primary request: two Japanese public administration staff, one woman and one man in neat business casual clothing, collaborating at a bright municipal office desk. One drafts a citizen information document on a laptop with a plausible AI chat assistant and document editor displayed, the other reviews a printed draft. Shelves and a daylight window in soft focus, calm professional authentic local government workplace, no official seals, readable words, recognizable government branding or flags."
+    }
+  ]
+}

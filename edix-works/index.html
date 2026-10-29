@@ -3,98 +3,127 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="東京都を拠点に活動するデザイナー、Edix Worksのポートフォリオ。グラフィックデザイン・Webデザイン・ディレクションの制作実績をご紹介します。">
+  <meta name="description" content="東京都を拠点に活動するデザイナー、Edix Worksのポートフォリオ。グラフィックデザイン・Webデザイン・ディレクションの実績をご紹介します。">
   <title>Edix Works</title>
   <link rel="stylesheet" href="./css/style.css">
   <script src="./js/works-carousel.js" defer></script>
+  <script src="./js/hero-motion.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="logo" href="#top">Edix Works</a>
+    <a class="logo" href="#top">Creative Factory</a>
     <nav aria-label="メインナビゲーション">
       <ul>
-        <li><a href="#service">Service</a></li>
-        <li><a href="#works">Works</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a class="pill contact-link" href="#about">Contact</a></li>
+        <li><a class="nav-link" href="#service"><img class="nav-icon" src="./assets/nav-service.svg" alt="" width="42" height="42"><span>Service</span></a></li>
+        <li><a class="nav-link" href="#works"><img class="nav-icon" src="./assets/nav-consultant.svg" alt="" width="42" height="42"><span>Consultant</span></a></li>
+        <li><a class="nav-link" href="#about"><img class="nav-icon" src="./assets/nav-about.svg" alt="" width="42" height="42"><span>About</span></a></li>
+        <li><a class="pill contact-link" href="#about">無料相談</a></li>
       </ul>
     </nav>
   </header>
   <main>
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">小林史典</h1>
-        <p>ASIとITの技術で人間の生活をより快適にしてゆくことをモットーに活動しています。</p>
+      <div class="hero-scene" aria-hidden="true">
+        <img class="hero-photo" src="./assets/hero-skyline.jpg" alt="" width="1916" height="821" fetchpriority="high" decoding="async">
+        <svg class="hero-screen-layer" viewBox="0 0 1916 821" preserveAspectRatio="xMaxYMid slice" fill="none">
+          <defs>
+            <clipPath id="hero-monitor-clip"><path d="m1625 283 177-25-24 297-175-45Z"/></clipPath>
+          </defs>
+          <g clip-path="url(#hero-monitor-clip)">
+            <path class="hero-screen-trace" d="m1692 402 12-9 10 5 12-22 12 7 13-32 13 8 14-29" stroke="#9de6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path class="hero-screen-trace hero-screen-trace-secondary" d="m1640 325 44-5m-45 14 30-4m-31 13 38-4m-39 13 23-3" stroke="#9de6ff" stroke-width="2" stroke-linecap="round"/>
+            <path class="hero-screen-scan" d="m1608 366 187-26" stroke="#c5f4ff" stroke-width="18" opacity=".1"/>
+          </g>
+        </svg>
       </div>
+      <div class="hero-atmosphere" aria-hidden="true"></div>
+      <div class="hero-reflection" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <h1 id="hero-title"><span class="hero-title-line">AIが進化する。</span><span class="hero-title-line"><span class="hero-title-phrase">人の可能性は、</span><span class="hero-title-phrase">もっと広がる。</span></span></h1>
+        <p class="hero-description"><span class="hero-description-lead"><span class="hero-description-phrase">テクノロジーの進化を、</span><span class="hero-description-phrase">人の成長へ。</span></span><span class="hero-description-line">AIと人がそれぞれの強みを活かし、</span><span class="hero-description-line"><span class="hero-description-phrase">創造性あふれる</span><span class="hero-description-phrase">新しい働き方をつくります。</span></span></p>
+      </div>
+      <button class="hero-motion-toggle" type="button" hidden>背景の動きを停止</button>
     </section>
     <section class="service" id="service" aria-labelledby="service-title">
       <div class="section-heading">
         <h2 id="service-title">Service</h2>
-        <p>サービス</p>
+        <p>取り組み</p>
       </div>
       <div class="service-grid content-width">
         <article class="service-card">
-          <div class="service-icon"><img class="graphic-icon" src="./assets/icon2.png" alt="" width="96" height="81"></div>
-          <h3>グラフィックデザイン</h3>
-          <p>ロゴやバナー、印刷物まで。伝えたい想いを形にし、ブランドの魅力がひと目で伝わるデザインを制作します。</p>
+          <div class="service-visual"><img src="./assets/editorial/service-process-audit.jpg" alt="業務フローと優先順位を整理するため、壁面のタスクカードを並べ替える様子" width="600" height="400" loading="lazy"></div>
+          <p class="service-step">01　分析・計画</p>
+          <h3>業務の棚卸しと<br>AI導入計画の作成</h3>
+          <p class="service-description">問い合わせ対応、議事録作成、帳票入力など、時間がかかる業務をヒアリングで洗い出します。作業時間・利用データ・導入費用を整理し、小さく試す業務と検証方法をまとめた導入計画をご提案します。</p>
         </article>
         <article class="service-card">
-          <div class="service-icon"><img class="web-icon" src="./assets/icon1.png" alt="" width="90" height="71"></div>
-          <h3>ウェブデザイン</h3>
-          <p>見やすさと使いやすさを大切に。AIを活用し、デザインから実装まで、目的に寄り添うWebサイトを制作します。</p>
+          <div class="service-visual"><img src="./assets/editorial/service-ai-integration.jpg" alt="社内文書の検索画面とネットワーク機器を使って業務データを連携する環境" width="600" height="400" loading="lazy"></div>
+          <p class="service-step">02　構築・導入</p>
+          <h3>社内文書のAI検索<br>帳票入力の自動化</h3>
+          <p class="service-description">社内マニュアルやFAQを探せるAIチャット、請求書の読み取り、報告書の下書き作成などを支援します。既存の表計算・顧客管理ツールとの連携を小規模に試し、回答の正確さやアクセス権限を確認して運用につなげます。</p>
         </article>
         <article class="service-card">
-          <div class="service-icon"><img class="direction-icon" src="./assets/icon3.png" alt="" width="90" height="77"></div>
-          <h3>ディレクション</h3>
-          <p>想いや課題を丁寧にひもとき、企画から制作の進行までをサポート。対話を重ね、目指すゴールへ一緒に進みます。</p>
+          <div class="service-visual"><img src="./assets/editorial/service-practical-training.jpg" alt="実務用のワークシートに操作手順を書き込みながらAIの使い方を学ぶ研修" width="600" height="400" loading="lazy"></div>
+          <p class="service-step">03　研修・改善</p>
+          <h3>実務で使うAI研修<br>導入後の効果検証</h3>
+          <p class="service-description">担当者が自社の資料を使って練習できる研修と、目的別の質問テンプレートを用意します。入力してよい情報や回答の確認手順も整理し、導入前後の作業時間・修正回数・利用状況を比較して改善点をご提案します。</p>
         </article>
       </div>
     </section>
     <section class="works" id="works" aria-labelledby="works-title">
       <div class="section-heading">
-        <h2 id="works-title">Works</h2>
-        <p>製作実績</p>
+        <h2 id="works-title">Consultant</h2>
+        <p>事例</p>
       </div>
       <div class="works-grid content-width" id="works-list">
         <article class="work-card">
-          <img src="./assets/work6.jpg" alt="水色の画面を使ったスマートフォンのUIデザイン" width="302" height="302">
-          <h3>ポートフォリオサイト制作</h3>
-          <p class="work-description">Figmaでデザインを設計し、AIを活用して、HTML/CSSで実装した個人サイトです。</p>
-          <p class="category">UIデザイン</p>
+          <img src="./assets/editorial/case-enterprise-ai.jpg" alt="社内AI基盤の運用状況や業務処理を大画面で確認する企業のオペレーションルーム" width="302" height="302" loading="lazy">
+          <h3>社内AIで年間78.8万時間の業務削減</h3>
+          <p class="work-description">青葉テクノロジーズは、社内AIアシスタントを議事録作成、コード生成、提案書作成などに活用しています。2025年度に総労働時間の3.4％にあたる78.8万時間を削減した業務効率化の事例です。</p>
         </article>
         <article class="work-card">
-          <img src="./assets/work1.jpg" alt="グラデーションを使った3台のスマートフォンのUIデザイン" width="302" height="302">
-          <h3>グラデーションのモバイルUI</h3>
-          <p class="work-description">柔らかなグラデーションとシンプルなボタンを組み合わせ、軽やかで親しみやすい印象に仕上げたモバイルUIです。</p>
-          <p class="category">UIデザイン</p>
+          <img src="./assets/editorial/case-meeting-notes.jpg" alt="面談内容を記録する会議用マイクと、音声波形や記録画面を表示したタブレット" width="302" height="302" loading="lazy">
+          <h3>面談の議事録作成と顧客管理をAIで連携</h3>
+          <p class="work-description">星和フィナンシャルは2024年6月、顧客の同意を得て面談内容を記録・要約するAI面談アシスタントを発表しました。次の対応事項やメールの下書きを作成し、顧客管理システムへの記録まで連携することで、面談後の事務作業を効率化しています。</p>
         </article>
         <article class="work-card">
-          <img src="./assets/work4.jpg" alt="紫色と白色のスマートフォンのグラフィックデザイン" width="302" height="302">
-          <h3>パープルのブランドビジュアル</h3>
-          <p class="work-description">パープルとホワイトを基調に、大胆な文字配置と余白で、洗練されたブランドの世界観を表現したビジュアルです。</p>
-          <p class="category">グラフィックデザイン</p>
+          <img src="./assets/editorial/case-payment-chat.jpg" alt="返品用の小包のそばで、スマートフォンのチャット窓口を使って問い合わせる様子" width="302" height="302" loading="lazy">
+          <h3>AI窓口が導入初月に230万件の対話に対応</h3>
+          <p class="work-description">決済サービスのミライペイメントは、返金・返品などに対応するAIアシスタントを導入しました。2024年の導入初月に、問い合わせチャットの約3分の2にあたる230万件の対話に対応し、問題解決までの時間を従来の11分から2分未満へ短縮した顧客対応改善の事例です。</p>
         </article>
         <article class="work-card">
-          <img src="./assets/work3.jpg" alt="オレンジ色のモバイル画面のグラフィックデザイン" width="302" height="302">
-          <h3>オレンジのタイポグラフィ</h3>
-          <p class="work-description">鮮やかなオレンジに白い文字を重ね、文字の大小と配置にリズムを持たせた、エネルギッシュなグラフィックです。</p>
-          <p class="category">グラフィックデザイン</p>
+          <img src="./assets/editorial/case-wagashi-forecast.jpg" alt="和菓子店の店頭で、販売予測を確認しながら大福の数量を調整する様子" width="302" height="302" loading="lazy">
+          <h3>和菓子店のAI需要予測で廃棄率を約57％削減</h3>
+          <p class="work-description">和菓子処 花結びは、販売実績や天候をもとに発注を支援するAI需要予測システムを店舗で活用しています。2025年11月に公表された、前年と比べて廃棄率を約57％削減し、経験に依存していた発注判断の負担も軽減した発注業務改善の事例です。</p>
         </article>
         <article class="work-card">
-          <img src="./assets/work5.jpg" alt="波の写真を使ったスマートフォンのWebデザイン" width="302" height="302">
-          <h3>海をテーマにしたモバイルサイト</h3>
-          <p class="work-description">波の写真を画面いっぱいに生かし、海の青と白い文字で爽やかな世界観を表現したモバイルサイトのデザインです。</p>
-          <p class="category">ウェブデザイン</p>
+          <img src="./assets/editorial/case-ai-question-writing.jpg" alt="教材や問題文の候補を見比べ、生成AIで作った設問を編集する作業机" width="302" height="302" loading="lazy">
+          <h3>生成AIの自動作問を現場研修で活用</h3>
+          <p class="work-description">未来教育ラボは、思考力を測るアセスメントの問題文や選択肢を生成AIで作る仕組みを実装しました。担当部門への研修や質問対応を重ね、現場でAIの可能性を体感することで、新たな効率化アイデアの創出につなげたAI活用定着の事例です。</p>
         </article>
         <article class="work-card">
-          <img src="./assets/work2.jpg" alt="パソコン、タブレット、スマートフォンで表示したWebデザイン" width="302" height="302">
-          <h3>マルチデバイス対応サイト</h3>
-          <p class="work-description">パソコン・タブレット・スマートフォンでの閲覧を想定し、画面サイズに合わせて情報を見やすく配置したサイトです。</p>
-          <p class="category">ウェブデザイン</p>
+          <img src="./assets/editorial/case-code-evaluation.jpg" alt="コードと自動テストの結果を並べ、AI開発支援の効果を比較する検証環境" width="302" height="302" loading="lazy">
+          <h3>比較実験でAI開発支援の効果を検証</h3>
+          <p class="work-description">蒼穹デジタルは、AIコードアシスタントを使う開発者450人と使わない200人を比較し、導入効果を検証しました。ビルド成功や週あたりのプルリクエストの増加を確認し、検証結果を開発支援AIの利用拡大につなげた効果検証の事例です。</p>
+        </article>
+        <article class="work-card" id="case-documents" hidden>
+          <img src="./assets/editorial/case-receipt-ocr.jpg" alt="大量の領収書をドキュメントスキャナーで読み取り、経費データに変換する様子" width="302" height="302" loading="lazy">
+          <h3>AI-OCRで月500万件の領収書を処理</h3>
+          <p class="work-description">経費管理サービスでは、領収書の画像から日付や金額などを読み取るAI-OCRを導入し、手入力していた経費処理を自動化しています。2025年に公表された、月500万件の領収書処理と月3万時間の手作業削減により、経理業務の負担軽減と処理能力の向上につなげた業務自動化の事例です。</p>
+        </article>
+        <article class="work-card" id="case-manufacturing" hidden>
+          <img src="./assets/editorial/case-factory-control.jpg" alt="工場の操作パネルで設備の制御フローや稼働状態を確認する作業" width="302" height="302" loading="lazy">
+          <h3>生成AIで設備制御プログラムを作成</h3>
+          <p class="work-description">産業用設備の設計では、自然言語の指示から制御プログラムや操作画面を作成するAIアシスタントが活用されています。2024年に公表された、操作画面の30秒での生成と、約20％の調整で利用できる制御コードの作成により、設計者の作業を支援したAI活用の事例です。</p>
+        </article>
+        <article class="work-card" id="case-municipal" hidden>
+          <img src="./assets/editorial/case-public-documents.jpg" alt="自治体の窓口で案内文の草稿を確認し、住民向けの資料を整える様子" width="302" height="302" loading="lazy">
+          <h3>自治体の文書作成で年間約2.3万時間の短縮を試算</h3>
+          <p class="work-description">ある自治体では、庁内チャットから生成AIを利用できる環境を整え、文書の下書きや要約、校正に活用しました。2023年の実証報告では、利用状況や職員へのヒアリングをもとに、文書作成事務で年間約2万2,700時間の短縮を試算しています。利用実態を確かめながら本格導入につなげた事例です。</p>
         </article>
       </div>
-      <div class="works-dots" role="group" aria-label="制作実績の表示切り替え" hidden></div>
-      <a class="pill view-more" href="#works-list">VIEW More</a>
+      <div class="works-dots" role="group" aria-label="公開事例の表示切り替え" hidden></div>
+      <button class="pill view-more" type="button" aria-expanded="false" aria-controls="case-documents case-manufacturing case-municipal">View More</button>
     </section>
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="section-heading">
@@ -103,12 +132,12 @@
       </div>
       <div class="profile">
         <div class="profile-portrait">
-          <img class="profile-photo" src="./assets/my-photo.png" alt="小林史典のプロフィールイラスト" width="200" height="200">
-          <img class="profile-photo profile-smile" src="./assets/my-photo-smile.png" alt="" aria-hidden="true" width="200" height="200">
+          <img class="profile-photo" src="./assets/kobayashi.png" alt="小林史典のプロフィール写真" width="200" height="200">
         </div>
         <div class="profile-copy">
-          <h3>小林史典</h3>
-          <p>WebデザインとAIコーディングを学習中の小林史典です。</p>
+          <h3>小林史典｜AIコンサルタント</h3>
+          <p>最先端のAI技術と人間の創造力を融合し、企業の課題解決と新たな価値創造を目指しています。生成AIやAIエージェント、Webアプリ開発の知識を活かし、業務効率化・コスト削減・売上向上につながる実践的なAI活用を追求しています。人工知能（AI）の未来を見据え、人とAIが共創する豊かな社会の実現に挑戦しています。</p>
+          <p class="profile-signature" lang="en">Fuminori Kobayashi</p>
         </div>
       </div>
     </section>

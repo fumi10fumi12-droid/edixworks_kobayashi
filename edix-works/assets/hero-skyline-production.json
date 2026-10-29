@@ -1,0 +1,14 @@
+{
+  "tool": "Built-in image_gen",
+  "reference": "assets/kobayashi.png",
+  "output": "assets/hero-skyline.jpg",
+  "prompt": "Use case: identity-preserve. Asset type: cinematic panoramic website hero poster and first-frame reference for a future video. Edit/reference target: the attached portrait identifies the SAME adult Japanese man. Preserve his recognizable identity, short close-cropped black hair, rectangular thin metal glasses, facial proportions, middle-aged appearance, black shirt and black blazer. Recreate him realistically in a new setting. Scene: an ultra-high-floor executive technology workspace at the very top of a towering skyscraper, with floor-to-ceiling glass looking sharply downward across a dense spectacular skyline of other skyscrapers far below. Blue-hour early evening, natural golden city lights and subtle cool-blue reflections. The man is actively using a refined IT workstation: hands naturally typing on a keyboard, two sleek realistic monitors displaying understated data dashboards and software windows with no readable text. Composition: very wide panoramic landscape, approximately 21:9. Man and workstation occupy the right third, recognizable three-quarter face oriented toward his monitors and the skyline. Keep his face in the upper-right third, not at the center. Expansive city view and clean quieter negative space across left and center for a website headline. Sophisticated high-end photographic realism, credible office furniture and anatomy, cinematic subtle lighting, elegant navy and warm amber palette. No cyberpunk, holograms, fantasy interfaces, robots, floating symbols, logos, watermarks, readable text or extra people. Single still frame suitable for a slow cinematic video shot. Must keep the real portrait man's identity rather than inventing a different businessman.",
+  "implementation": "Static photographic image with CSS camera movement, layered glass reflections, ambient light and SVG display traces. No generated video file or external video service.",
+  "motion": {
+    "cameraSeconds": 28,
+    "ambientSeconds": 18,
+    "glassSeconds": 24,
+    "screenSeconds": 9,
+    "controls": "Pause/resume; static image when prefers-reduced-motion is enabled."
+  }
+}

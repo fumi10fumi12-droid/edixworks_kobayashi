@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "id": "case-documents",
+      "source": "https://www.microsoft.com/en/customers/story/23693-ramp-azure-ai-services",
+      "date": "2025-04-30",
+      "note": "Rampの領収書OCR。企業名・製品名は本文で一般化。月500万件、月3万時間の公表値。"
+    },
+    {
+      "id": "case-manufacturing",
+      "source": "https://press.siemens.com/global/en/pressrelease/siemens-and-microsoft-scale-industrial-ai",
+      "date": "2024-10-24",
+      "note": "Siemens Industrial Copilot。企業名・製品名は本文で一般化。操作画面30秒、生成コード約20%の調整。"
+    },
+    {
+      "id": "case-municipal",
+      "source": "https://www.city.yokosuka.kanagawa.jp/0835/nagekomi/documents/yokosuka-chatgpt-2-houkoku.pdf",
+      "date": "2023-06-05",
+      "note": "横須賀市の実証報告51ページ。年間22,700時間は利用状況・ヒアリングに基づく試算であり、実測値ではない。自治体名は本文で一般化。"
+    }
+  ]
+}
