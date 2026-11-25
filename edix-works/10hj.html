@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>カップラーメンの作り方・食べ方</title>
+<style>
+:root{color-scheme:light;--ink:#25323c;--muted:#53616c;--accent:#245d71;--line:#dce3e7;--paper:#fff;--bg:#f3f6f7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;font-size:16px;line-height:1.9;overflow-wrap:anywhere}
+main{max-width:860px;margin:40px auto;padding:40px 54px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+header{border-bottom:2px solid var(--accent);padding-bottom:24px;margin-bottom:28px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.09em;color:var(--accent);margin:0 0 8px}
+h1{font-size:clamp(25px,4.5vw,34px);line-height:1.45;margin:0 0 10px;letter-spacing:.02em}
+.lead{font-size:15px;color:var(--muted);margin:0}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 34px;padding:12px 0;border-bottom:1px solid var(--line)}
+nav a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px;padding:4px 0}nav a:hover{text-decoration:underline}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+section{margin:0 0 34px;scroll-margin-top:20px}
+h2{font-size:22px;line-height:1.5;color:var(--accent);margin:0 0 8px;padding:9px 13px;background:#eef5f7;border-left:4px solid var(--accent);border-radius:0 5px 5px 0}
+article{padding:13px 0 14px;border-bottom:1px solid var(--line)}
+h3{margin:0 0 7px;font-size:17px;line-height:1.65;font-weight:700}
+.step{color:var(--accent);margin-right:.65em;white-space:nowrap}.range{color:var(--muted);font-size:13px;font-weight:400;display:inline-block;margin-left:.6em;white-space:nowrap}
+p{margin:0}article p{line-height:1.95}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:10px 12px}th{background:#f0f4f5;font-weight:700}code{font-family:ui-monospace,SFMono-Regular,monospace;font-size:.95em;color:#245d71}footer{font-size:14px;color:var(--muted);padding-top:14px;border-top:1px solid var(--line)}
+@media(max-width:600px){main{margin:0;border:0;border-radius:0;padding:24px 20px}h2{font-size:20px}h3{font-size:16px}.range{margin-left:0;display:block}nav{gap:8px 16px}th,td{padding:8px 6px;font-size:13px}}
+@media print{@page{margin:16mm}body{background:#fff;font-size:10.5pt;line-height:1.65}main{max-width:none;margin:0;padding:0;border:0}nav{display:none}header{margin-bottom:14px;padding-bottom:12px}section{margin-bottom:18px}h2,h3{break-after:avoid}article{break-inside:avoid;padding:9px 0}article p{line-height:1.65}h2{font-size:15pt;background:none}h3{font-size:12pt}footer{font-size:9pt}}
+</style>
+</head>
+<body>
+<main>
+<header><p class="eyebrow">アルゴリズムの学習教材</p><h1>カップラーメンの作り方・食べ方</h1><p class="lead">全18段階・270工程の要約 ｜ 各段階50字程度</p><p class="lead">電気ケトルと箸を使用し、準備から食事終了までを扱う。商品の調理説明を優先する。</p></header>
+<nav aria-label="目次"><a href="#preparation">A. 準備</a><a href="#cooking">B. 調理</a><a href="#finishing">C. 仕上げ</a><a href="#eating">D. 食事</a><a href="#programming">基本構造</a></nav>
+<section id="preparation"><h2>A. 準備</h2>
+<article><h3><span class="step">第1段階</span>手を洗う<span class="range">（1〜15工程）</span></h3><p>両手を水でぬらし、石けんで手のひらや指の間、手首まで洗う。水で十分にすすぎ、清潔なタオルで拭く。</p></article>
+<article><h3><span class="step">第2段階</span>カップラーメンを準備する<span class="range">（16〜30工程）</span></h3><p>食べたい商品を選び、賞味期限と容器の破損を確認する。異常がなければ平らで安定した調理台に置く。</p></article>
+<article><h3><span class="step">第3段階</span>調理方法を確認する<span class="range">（31〜45工程）</span></h3><p>容器の説明を読み、お湯の量、調理時間、具材の投入時期、注意事項やアレルギー表示を確認する。箸とタイマーを用意する。</p></article>
+<article><h3><span class="step">第4段階</span>カップラーメンを開封する<span class="range">（46〜60工程）</span></h3><p>包装フィルムがあれば取り除く。容器を片手で押さえ、フタのつまみを引っ張り、指定された位置まで開ける。</p></article>
+<article><h3><span class="step">第5段階</span>小袋を取り出す<span class="range">（61〜75工程）</span></h3><p>容器内の小袋をすべて取り出し、表示を読んで先入れ用と後入れ用に分類する。小袋がなければ省略する。</p></article>
+</section>
+<section id="cooking"><h2>B. 調理</h2>
+<article><h3><span class="step">第6段階</span>先入れの具材を入れる<span class="range">（76〜90工程）</span></h3><p>先入れ用の小袋を開封し、中身を容器に入れる。小袋が残っていれば同じ作業を繰り返し、なければ次へ進む。</p></article>
+<article><h3><span class="step">第7段階</span>電気ケトルに水を入れる<span class="range">（91〜105工程）</span></h3><p>電気ケトルに必要な量の水を入れる。最低・最大水量の範囲内か確認し、フタを閉めて外側の水滴を拭く。</p></article>
+<article><h3><span class="step">第8段階</span>お湯を沸かす<span class="range">（106〜120工程）</span></h3><p>電気ケトルを乾いた電源台に置き、電源を入れる。水が沸騰するまで待ち、加熱が停止したことを確認する。</p></article>
+<article><h3><span class="step">第9段階</span>熱湯を注ぐ<span class="range">（121〜135工程）</span></h3><p>容器内の水位の目印を確認する。熱湯をゆっくり注ぎ、目印に達したら停止して電気ケトルを電源台に戻す。</p></article>
+<article><h3><span class="step">第10段階</span>フタを閉じて時間を計測する<span class="range">（136〜150工程）</span></h3><p>熱湯を注いだらタイマーを開始し、フタを閉じる。指定があれば後入れの液体スープをフタの上で温める。</p></article>
+</section>
+<section id="finishing"><h2>C. 仕上げ</h2>
+<article><h3><span class="step">第11段階</span>調理時間の終了を待つ<span class="range">（151〜165工程）</span></h3><p>タイマーがゼロになるまで待つ。指定時間が経過したら小袋などを取り除き、蒸気に注意してフタを開ける。</p></article>
+<article><h3><span class="step">第12段階</span>後入れのスープを入れる<span class="range">（166〜180工程）</span></h3><p>後入れ用の小袋を開封し、中身を容器に入れる。小袋が残っていれば繰り返し、なければ次の工程に進む。</p></article>
+<article><h3><span class="step">第13段階</span>麺とスープを混ぜる<span class="range">（181〜195工程）</span></h3><p>箸で麺を持ち上げてほぐし、容器の底からスープと混ぜる。粉末や麺の固まりがなくなるまで繰り返す。</p></article>
+<article><h3><span class="step">第14段階</span>食事をする場所に移動する<span class="range">（196〜210工程）</span></h3><p>容器が安全に持てる温度か確認する。水平に保って食事場所へ運び、箸とともにテーブルに置いて座る。</p></article>
+</section>
+<section id="eating"><h2>D. 食事</h2>
+<article><h3><span class="step">第15段階</span>箸で麺をつかむ<span class="range">（211〜225工程）</span></h3><p>箸で一口分の麺を挟んで持ち上げる。量が多すぎれば容器に戻して選び直し、余分なスープを落とす。</p></article>
+<article><h3><span class="step">第16段階</span>麺を冷まして口に入れる<span class="range">（226〜240工程）</span></h3><p>麺が熱すぎる場合は息を吹きかけて冷ます。食べられる温度になったら口に入れ、箸を離して唇を閉じる。</p></article>
+<article><h3><span class="step">第17段階</span>麺をかんで飲み込む<span class="range">（241〜255工程）</span></h3><p>麺を十分にかんでから飲み込む。容器内に麺や具材が残っていれば、第15段階に戻って食べる動作を繰り返す。</p></article>
+<article><h3><span class="step">第18段階</span>スープを飲む<span class="range">（256〜270工程）</span></h3><p>スープを飲むか判断する。飲む場合は温度を確認し、容器を傾けて少量ずつ飲む。飲み終えたら食事を終了する。</p></article>
+</section>
+<section id="programming"><h2>プログラミングの三大基本構造</h2>
+<table><thead><tr><th scope="col">基本構造</th><th scope="col">具体的な作業</th><th scope="col">Java</th></tr></thead><tbody><tr><td>順次処理</td><td>開封、給水、加熱</td><td>通常の命令文</td></tr><tr><td>条件分岐</td><td>小袋の有無を判断する</td><td><code>if</code>・<code>else</code></td></tr><tr><td>繰り返し処理</td><td>麺がなくなるまで食べる</td><td><code>while</code>・<code>for</code></td></tr></tbody></table>
+</section>
+<footer>全18段階・270工程の要約。食後の後片付けは含まない。</footer>
+</main>
+</body>
+</html>
+​
